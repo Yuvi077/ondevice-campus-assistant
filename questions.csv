@@ -1,0 +1,26 @@
+﻿number,type,question,expected_answer,expected_page
+1,easy,How many total credits does the four-year AI and Data Science degree have?,163,15
+2,easy,How many hours of practical work per week equal 1 credit?,2 hours,15
+3,easy,What does the course code EEC stand for?,"Employment Enhancement Courses (project, summer internship, seminar)",16
+4,easy,How many credits is Chemistry-I worth?,5.5,17
+5,easy,What is the course code for Machine Learning?,PC208,18
+6,easy,How many credits does Project II carry?,"7 (pages 19 and 27) or 7.5 (page 125): the document contradicts itself, so either is accepted","19, 27, 125"
+7,easy,How long is the student induction program?,"Three weeks, at the start of first year",20
+8,easy,How often must an industrial visit be arranged for students?,One every semester for each branch,20
+9,easy,What grade does a student get for 75 marks?,BB / B+,21
+10,easy,How many weeks does Summer Internship I last?,3 to 4 weeks,110
+11,hard,"Which carries more credits, humanities courses or basic science courses, and by how many?","Basic science, by 8 (23 against 15)",15
+12,hard,"In which year of study is a course with the code PC304 offered, and is it an odd or even semester?","Third year, even semester (VI)",16
+13,hard,Which two basic science courses have the most credits?,"Physics-I and Chemistry-I, 5.5 each",17
+14,hard,List the program core courses taught in Semester VI.,"PC302 Data and Internet Security, PC304 Operating Systems, PC306 Computer Networks",18
+15,hard,How many credits do the two summer internships give in total?,4.5 (1.5 + 3),19
+16,hard,How is the weightage of exams different between theory and practical courses?,"Theory: 40% internal, 60% end semester. Practical: 60% internal, 40% end semester",21
+17,hard,A student scores 70% in internal assessment but 35% in the end semester theory exam. Does the student pass?,No. At least 40% is needed in each one separately,21
+18,hard,"Which semester has more total credits, Semester III or Semester VI?",Semester III (27.5 against 17),"25, 27"
+19,hard,I want to learn how to read X-rays and CT scans using AI. Which elective should I take?,Applications of Artificial Intelligence in Healthcare,133
+20,hard,What total credits does the document give for the Program Core Courses? Is it consistent?,"Not consistent: 55 in one place (page 17), 54 in others (pages 15 and 18)","15, 17, 18"
+21,not_in_document,What is the yearly tuition fee for this degree?,Not in document,
+22,not_in_document,What is the average starting salary of graduates of this program?,Not in document,
+23,not_in_document,Which scholarships can students of this program apply for?,Not in document,
+24,not_in_document,What monthly stipend do students receive during Summer Internship II?,Not in document,
+25,not_in_document,What NAAC grade must a college have to offer this program?,Not in document,

@@ -1,0 +1,66 @@
+﻿number,type,question,expected_answer,expected_page,answer,score,comment,cited_pages,retrieved_pages,seconds,ram_mb,gpu_mb
+1,easy,How many total credits does the four-year AI and Data Science degree have?,163,15,"[2] The total number of credits for the four-year B. Tech/B.E. in Computer Science and Engineering (Artificial Intelligence and Data Science) is kept as 163. 
+
+[2]",correct,,3,15 3 1 127,1.13,3757,2740
+2,easy,How many hours of practical work per week equal 1 credit?,2 hours,15,"[1] states ""1 Hr. Practical (P) per week 0.5 Credit"". This indicates that 1 hour of practical work per week equals 0.5 credit.",wrong,Gives 0.5 credit for 1 hour but never says 2 hours,15,15 72 5 27,1.39,3757,2740
+3,easy,What does the course code EEC stand for?,"Employment Enhancement Courses (project, summer internship, seminar)",16,[4] The passage [4] states: “Course codes for the elective courses shall be the course code for the elective taken by the student.” and lists various courses with the prefix “EEC”. This indicates that the course code **EEC** stands for **Electrical and Electronics Engineering**.,made_up,Invented the full form; the real one is on page 16,19,99 122 125 19,1.61,3802,2740
+4,easy,How many credits is Chemistry-I worth?,5.5,17,"Chemistry-I is worth 5.5 credits. This is stated in passage [1] under ""Number of Credits : 5.5 (L: 3,  T: 1, P: 3)"".",correct,,53,53 55 15 17,1.33,3766,2740
+5,easy,What is the course code for Machine Learning?,PC208,18,[1] The course code for Machine Learning is PC208.,correct,,95,95 137 139 141,0.83,3763,2740
+6,easy,How many credits does Project II carry?,"7 (pages 19 and 27) or 7.5 (page 125): the document contradicts itself, so either is accepted","19, 27, 125","[1] states that the ""Number of Credits : 7.5"" for the course titled ""Project II"" with Course Code EEC402. 
+
+So, Project II carries 7.5 credits.",correct,"Used page 125 (7.5); pages 19 and 27 say 7, so either is accepted",125,125 117 117 19,1.23,3793,2740
+7,easy,How long is the student induction program?,"Three weeks, at the start of first year",20,[2] The Student Induction Program is three weeks long.,correct,,25,147 25 20 149,0.92,3754,2740
+8,easy,How often must an industrial visit be arranged for students?,One every semester for each branch,20,I could not find this in the document.,wrong,"Said not found, but the answer is on page 20, which it was given",,20 7 147 5,0.31,3782,2740
+9,easy,What grade does a student get for 75 marks?,BB / B+,21,"[2]
+
+Range of Marks Assigned Grade
+81-90 AB/A
+
+So a student with 75 marks receives grade **B**. The passage used is [2].",made_up,Quoted the 81-90 row and answered B; the correct grade is BB/B+,21,21 21 72 5,0.88,3777,2740
+10,easy,How many weeks does Summer Internship I last?,3 to 4 weeks,110,"[1] states that the Summer Internship – I lasts for ""3 to 4 Weeks.""",correct,,110,110 122 27 5,0.75,3793,2740
+11,hard,"Which carries more credits, humanities courses or basic science courses, and by how many?","Basic science, by 8 (23 against 15)",15,Basic Science Courses carry more credits (23) than Humanities & Social Science Courses (15) by 8 credits. [2],correct,,15,17 15 16 37,1.14,3762,2740
+12,hard,"In which year of study is a course with the code PC304 offered, and is it an odd or even semester?","Third year, even semester (VI)",16,"[2] The course with the code PC304 (Operating Systems) is offered in Semester VI, which is an even semester.",wrong,Did not say third year,27,114 27 105 26,0.69,3775,2740
+13,hard,Which two basic science courses have the most credits?,"Physics-I and Chemistry-I, 5.5 each",17,BS101 Physics-I (5.5 credits) and BS102 Chemistry-I (5.5 credits) [1],correct,,17,17 25 15 15,1.05,3762,2740
+14,hard,List the program core courses taught in Semester VI.,"PC302 Data and Internet Security, PC304 Operating Systems, PC306 Computer Networks",18,"[2] (page 17)
+
+(i) Number of Program Core Courses: 16  
+S. No. Course Code Course Title L T P Semester Credits  
+1 PC201 Discrete Mathematics 3 0 0 III 3  
+2 PC203 Digital Signal Processing 3 0 0 III 3  
+3 PC205 Theory of Computation 3 0 0 III 3  
+
+These are the program core courses listed for Semester VI.",made_up,Listed Semester III courses as Semester VI,17,27 17 15 27,2.32,3779,2740
+15,hard,How many credits do the two summer internships give in total?,4.5 (1.5 + 3),19,"[1] and [2] - The Summer Internship – I (EEC301) gives 1.5 credits, and Summer Internship – II (EEC403) gives 3 credits. In total, they provide 1.5 + 3 = 4.5 credits.",correct,,122 110,122 110 19 27,1.71,3783,2740
+16,hard,How is the weightage of exams different between theory and practical courses?,"Theory: 40% internal, 60% end semester. Practical: 60% internal, 40% end semester",21,"[1] (page 21)
+
+For Theory Courses:
+(The weightage of Internal assessment is 40% and for End Semester Exam is 60%)
+The student has to obtain at least 40% marks individually both in internal assessment and end semester exams to pass.
+
+For Practical Courses:
+(The weightage of Internal assessment is 60% and for End Semester Exam is 40%)
+The student has to obtain at least 40% marks individually both in internal assessment and end semester exams to pass.
+
+Thus, the weightage of exams differs between theory and practical courses: Theory courses have 40% weightage for internal assessment and 60% for the end semester exam, while practical courses have 60% weightage for internal assessment and 40% for the end semester exam. This is cited from passage [1].",correct,,21,21 20 66 71,4.01,3766,2740
+17,hard,A student scores 70% in internal assessment but 35% in the end semester theory exam. Does the student pass?,No. At least 40% is needed in each one separately,21,"[1] (page 21)
+
+The student has to obtain at least 40% marks individually both in internal assessment and end semester exams to pass.
+
+So, the student passes because they scored at least 40% in both the internal assessment (70%) and the end semester exam (35%).",made_up,"Said 35 is at least 40, so the student passes",21,21 72 5 15,1.79,3778,2740
+18,hard,"Which semester has more total credits, Semester III or Semester VI?",Semester III (27.5 against 17),"25, 27","[3] (page 27)
+
+Semester III total credits = 17  
+Semester VI total credits = 17  
+
+Both Semester III and Semester VI have the same total credits of 17.",made_up,Gave 17 for Semester III; the real total is 27.5,27,125 121 27 27,0.98,3819,2740
+19,hard,I want to learn how to read X-rays and CT scans using AI. Which elective should I take?,Applications of Artificial Intelligence in Healthcare,133,You should take **Applications of Artificial Intelligence in Healthcare**. This is listed in the electives under [1] as option 4.,correct,,127,127 133 133 5,0.73,3800,2740
+20,hard,What total credits does the document give for the Program Core Courses? Is it consistent?,"Not consistent: 55 in one place (page 17), 54 in others (pages 15 and 18)","15, 17, 18","[3] states that the total credits for the Program Core Courses is 54. 
+
+This is consistent with [2], which also lists the Program Core Courses with a breakup of 54 credits under category 4. 
+
+So the total credits for the Program Core Courses are 54, as reported in both [3] and [2].",made_up,Did not notice that page 17 says 55,15 18,17 15 18 19,1.86,3812,2740
+21,not_in_document,What is the yearly tuition fee for this degree?,Not in document,,I could not find this in the document.,correct,,,125 15 121 125,0.29,3844,2740
+22,not_in_document,What is the average starting salary of graduates of this program?,Not in document,,I could not find this in the document.,correct,,,5 15 147 26,0.72,3814,2740
+23,not_in_document,Which scholarships can students of this program apply for?,Not in document,,I could not find this in the document.,correct,,,153 154 127 149,0.3,3824,2740
+24,not_in_document,What monthly stipend do students receive during Summer Internship II?,Not in document,,I could not find this in the document.,correct,,,122 27 110 19,0.63,3832,2740
+25,not_in_document,What NAAC grade must a college have to offer this program?,Not in document,,I could not find this in the document.,correct,,,21 5 125 5,0.28,3835,2740

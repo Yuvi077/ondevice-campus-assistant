@@ -1,0 +1,100 @@
+﻿number,type,question,expected_answer,expected_page,answer,score,comment,cited_pages,retrieved_pages,seconds,ram_mb,gpu_mb
+1,easy,How many total credits does the four-year AI and Data Science degree have?,163,15,"[2] (page 1)
+
+2
+Model Curriculum for UG Degree Course in Computer Science and Engineering
+Artificial Intelligence and Data Science (AI&DS)
+ALL INDIA COUNCIL FOR TECHNICAL EDUCATION
+NELSON MANDELA MARG, Vasant Kunj, New Delhi – 110070
+www.aicte-india.org
+
+The total number of credits for the four-year B. Tech/B.E. in Computer Science and Engineering (Artificial Intelligence and Data Science) is kept as 163.",correct,,3,15 3 1 5,2.75,3804,2740
+2,easy,How many hours of practical work per week equal 1 credit?,2 hours,15,"[4] (page 79)
+
+The passage states: ""The practice problems should be in synch with the class room teaching and should cover the concepts of data structures to be implemented in the programming problems such as implementation of data structures using OOD methods and abstraction of data structures using operations defined on them and then using these data structures build a problem solution that the instructor may choose.""
+
+This indicates that 2 Hours Practical (P) per week equals 1 Credit, as per the credit breakdown in the curriculum (specifically, 2 Hours Practical (P) per week 1 Credit is listed in the curriculum [1]).
+
+So the answer is: 2 hours of practical work per week equal 1 credit, as cited from [1].",correct,"Right answer, but quotes an irrelevant passage as well",15 79,15 20 25 79,3.75,3880,2740
+3,easy,What does the course code EEC stand for?,"Employment Enhancement Courses (project, summer internship, seminar)",16,"[2] (page 122)
+
+The course code EEC stands for Electrical and Electronics Engineering.",made_up,Invented the full form; the real one is on page 16,122,99 122 19 125,0.76,3914,2740
+4,easy,How many credits is Chemistry-I worth?,5.5,17,5.5 credits (from passage [1]).,correct,,53,53 55 55 17,0.68,3887,2740
+5,easy,What is the course code for Machine Learning?,PC208,18,[1] The course code for Machine Learning is PC208.,correct,,95,95 139 141 137,0.85,3897,2740
+6,easy,How many credits does Project II carry?,"7 (pages 19 and 27) or 7.5 (page 125): the document contradicts itself, so either is accepted","19, 27, 125","[1] states that the ""Number of Credits : 7.5"" for the course titled ""Project II"" with Course Code ""EEC402"".",correct,"Used page 125 (7.5); pages 19 and 27 say 7, so either is accepted",125,125 19 27 117,1.02,3931,2740
+7,easy,How long is the student induction program?,"Three weeks, at the start of first year",20,[2] The Student Induction Program is a three-week duration.,correct,,20,147 20 154 5,0.9,3883,2740
+8,easy,How often must an industrial visit be arranged for students?,One every semester for each branch,20,"[2] (page 151)
+
+a. It is mandatory to arrange one industrial visit every semester for the students of each branch.",correct,,151,20 151 72 152,0.72,3880,2740
+9,easy,What grade does a student get for 75 marks?,BB / B+,21,"[2]
+
+According to the grading table in passage [2], the range for a grade of **B** is 71-80 marks. Since 75 falls within this range, a student who scores 75 marks receives a **B** grade.",made_up,Range is right but B is a different grade; the correct one is BB/B+,21,21 21 72 19,1.23,3894,2740
+10,easy,How many weeks does Summer Internship I last?,3 to 4 weeks,110,"[1] states ""Internship of 3 to 4 Weeks to be performed by student in the summer break between Semester IV and V."" 
+
+So the answer is 3 to 4 weeks, citing [1].",correct,,110,110 122 19 27,1.31,3917,2740
+11,hard,"Which carries more credits, humanities courses or basic science courses, and by how many?","Basic science, by 8 (23 against 15)",15,"Basic Science Courses carry more credits by 8. 
+
+Passage [2] states:
+- Humanities & Social Science Courses: 15 credits
+- Basic Science Courses: 23 credits
+
+The difference is 23 - 15 = 8. 
+
+[2]",correct,,15,16 15 17 15,1.3,3891,2740
+12,hard,"In which year of study is a course with the code PC304 offered, and is it an odd or even semester?","Third year, even semester (VI)",16,"The course with the code PC304 is offered in the **second year** of study, which corresponds to an **even semester**. This is indicated by the course level coding scheme in passage [1], where ""201, 202 … etc. for second year."" (odd numbers are for odd semester courses and even numbers are for even semester courses). So the answer is cited as [1].",made_up,Said second year; codes in the 300s are third year,16,16 114 19 110,1.87,3898,2740
+13,hard,Which two basic science courses have the most credits?,"Physics-I and Chemistry-I, 5.5 each",17,"[2] (page 17)
+
+(ii) Credits: 23
+
+S. No. Course Code Course Title L T P Semester Credits
+1 BS101 Physics-I 3 1 3 I 5.5
+2 BS103 Mathematics-I 3 1 0 I 4
+
+The two basic science courses with the most credits are BS101 Physics-I (5.5 credits) and BS103 Mathematics-I (4 credits), totaling 9.5 credits.",made_up,Named Mathematics-I (4 credits) instead of Chemistry-I (5.5),17,15 17 5 15,2.63,3882,2740
+14,hard,List the program core courses taught in Semester VI.,"PC302 Data and Internet Security, PC304 Operating Systems, PC306 Computer Networks",18,I could not find this in the document.,wrong,Said not found; the Semester VI table was not among the top passages,,17 15 20 17,0.31,3899,2740
+15,hard,How many credits do the two summer internships give in total?,4.5 (1.5 + 3),19,"[2] and [4] 
+
+The two summer internships are EEC301 (Summer Internship – I) and EEC403 (Summer Internship – II). 
+
+ECE301 gives 1.5 credits and EEC403 gives 3 credits. 
+
+Total credits = 1.5 + 3 = 4.5 credits. 
+
+So the answer is 4.5 credits, citing [2] and [4].",correct,"Right total, but mistyped EEC301 as ECE301",122 27,19 122 5 27,2.06,3897,2740
+16,hard,How is the weightage of exams different between theory and practical courses?,"Theory: 40% internal, 60% end semester. Practical: 60% internal, 40% end semester",21,"[1] (page 21)
+
+For Theory Courses: (The weightage of Internal assessment is 40% and for End Semester Exam is 60%)
+For Practical Courses: (The weightage of Internal assessment is 60% and for End Semester Exam is 40%)
+
+This passage clearly states the difference in weightage between theory and practical courses.",correct,,21,21 20 71 15,2.02,3887,2740
+17,hard,A student scores 70% in internal assessment but 35% in the end semester theory exam. Does the student pass?,No. At least 40% is needed in each one separately,21,"[1]
+
+The student has to obtain at least 40% marks individually both in internal assessment and end semester exams to pass. Since the student scored 70% in internal assessment and 35% in the end semester exam, the failure is due to the end semester exam marks being below the passing threshold of 40%. Therefore, the student does not pass.
+
+Passage used: [1] (page 21)",correct,,21,21 72 20 21,2.07,3872,2740
+18,hard,"Which semester has more total credits, Semester III or Semester VI?",Semester III (27.5 against 17),"25, 27","[2] (page 19)
+
+Semester III total credits = 16  
+Semester VI total credits = 17  
+
+So, Semester VI has more total credits.",made_up,Invented 16 for Semester III; the real total is 27.5,19,27 19 27 11,1.2,3879,2740
+19,hard,I want to learn how to read X-rays and CT scans using AI. Which elective should I take?,Applications of Artificial Intelligence in Healthcare,133,"[1]
+
+The elective you should take is **XXNNN Applications of Artificial Intelligence in Healthcare**. This course includes ""Medical image and video analysis: X-Ray, CT-Scan"" as part of its content. 
+
+Reference(s):
+[1] (page 133) XXNNN Applications of Artificial Intelligence in Healthcare ... ""Medical image and video analysis: X-Ray, CT-Scan""",correct,,133,133 19 133 121,1.89,3875,2740
+20,hard,What total credits does the document give for the Program Core Courses? Is it consistent?,"Not consistent: 55 in one place (page 17), 54 in others (pages 15 and 18)","15, 17, 18","[4] (page 18)
+
+Total Credits 54
+
+Yes, it is consistent with [2] which states:
+
+4. Program Core Courses (Branch specific) 54
+
+So the total credits for Program Core Courses is 54, matching both passages.",made_up,Did not notice that page 17 says 55,15 18,17 15 15 18,1.46,3874,2740
+21,not_in_document,What is the yearly tuition fee for this degree?,Not in document,,I could not find this in the document.,correct,,,1 15 3 5,0.3,3882,2740
+22,not_in_document,What is the average starting salary of graduates of this program?,Not in document,,I could not find this in the document.,correct,,,147 15 7 5,0.78,3845,2740
+23,not_in_document,Which scholarships can students of this program apply for?,Not in document,,I could not find this in the document.,correct,,,149 149 147 147,0.32,3847,2740
+24,not_in_document,What monthly stipend do students receive during Summer Internship II?,Not in document,,I could not find this in the document.,correct,,,122 19 27 110,0.64,3875,2740
+25,not_in_document,What NAAC grade must a college have to offer this program?,Not in document,,I could not find this in the document.,correct,,,5 21 72 148,0.7,3854,2740
