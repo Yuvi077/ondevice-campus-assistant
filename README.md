@@ -82,4 +82,4 @@ To repeat a run, move the old results file away first, then use `python evaluate
 
 ## AI tools used
 
-Claude Code (Anthropic) helped me write the code. It also drafted the 25 test questions and the scores.
+The code was written with the help with claude.
